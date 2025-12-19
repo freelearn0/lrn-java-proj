@@ -1,0 +1,7 @@
+# Java 项目学习指南
+
+> 原文：[`zh.annas-archive.org/md5/213b34f3b33252c99b2c0bd8aff6356f`](https://zh.annas-archive.org/md5/213b34f3b33252c99b2c0bd8aff6356f)
+> 
+> 译者：[飞龙](https://github.com/wizardforcel)
+> 
+> 协议：[CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/)
